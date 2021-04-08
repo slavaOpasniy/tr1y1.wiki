@@ -4,7 +4,7 @@
 
 - fireStructuredText item
 - second item
-- third item
+- mid item
 
 Нумерованный список:
 
